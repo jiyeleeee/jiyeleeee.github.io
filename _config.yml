@@ -1,21 +1,21 @@
-title: Abhishek Nagekar
-description: Web & Security Engineer
-site_title: '@abhn - Abhishek Nagekar'
+title: Jiyeon Lee
+description: AI Engineer & Data Analytics
+site_title: '@jiyelee - Jiyeon Lee '
 
 # Build settings
 markdown: kramdown
 exclude: [vendor/ruby]
 
 # Personalization
-github_username: abhn
-blog_url: https://www.nagekar.com
-email: abhishek@nagekar.com
-keybase_username: abhn
-twitter_username: abhn_
-reddit_username: abhn
+github_username: jiyeleeee
+blog_url: https://jiyeleeee.github.io
+email: jiyeon1997lee@gmail.com
+#keybase_username: 
+#twitter_username: 
+#reddit_username: 
 
 # absolute or relative
-profile_picture: assets/images/pp.jpg
+profile_picture: assets/images/Jiyeon_Lee_Photo_1.jpg
 
 # Google Analytics ID
 google_analytics: 
