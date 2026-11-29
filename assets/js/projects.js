@@ -38,7 +38,7 @@ let projects_obj = [
         categories: ['featured', 'aillm', 'research']
     },
 
-        {
+    {
         image: false,
         link: assets/images/Seminarpaper_JiyeonLee.pdf,
         title: 'Seminar Paper - LLM Translation of Korean Poetry',
