@@ -381,10 +381,10 @@ img {
 
 .profile-pic {
   border-radius: 50%;
-  width: 150px;
-  height: 150px;
-  border: solid 1px white;
-  object-fit: cover;
+  width: 170px;
+  height: 170px;
+  object-fit: contain;
+  background-color: #eeeeee;
 }
 
 .profile-pic:hover {
