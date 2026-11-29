@@ -5,7 +5,8 @@ site_title: '@jiyelee - Jiyeon Lee '
 # Build settings
 markdown: kramdown
 exclude: [vendor/ruby]
-baseurl: /portfolio
+#baseurl: /portfolio
+baseurl: ""
 permalink: /blog/:year/:month/:title/
 
 
