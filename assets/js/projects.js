@@ -52,7 +52,7 @@ let projects_obj = [
         image: false,
         link: '/assets/images/KG_ppt.pdf',
         title: 'European Tourism Knowledge Graph',
-        demo: '/assets/images/KG_video.mp4',
+        video: '/assets/images/KG_video.mp4',
         technologies: ['Python', 'Neo4j', 'Cypher', 'Neo4j Python Driver', 'pandas', 'SciPy', 'Eurostat SDMX (XML)', 'Streamlit', 'streamlit-agraph', 'Plotly'],
         description: "A knowledge graph of tourism flows between European countries, built from Eurostat open data on data.europa.eu covering 12 years. I collected and cleaned the data, modelled it in Neo4j as countries linked to destinations by yearly flows with trip duration, and wrote the Cypher analyses: reciprocal tourism blocs, one-sided routes, post-COVID recovery from 2019 to 2022, short versus long stay destinations, hub centrality and how the network changed over time. A Streamlit app lets non-technical users run predefined or custom queries and see the results as charts.",
         categories: ['data']
@@ -84,6 +84,12 @@ let project_mapper = project => {
                 ${project.image ?
                     `<div class="card__image border-tlr-radius">
                         <img src="${project.image}" alt="${project.title}" class="border-tlr-radius">
+                    </div>`
+                : ''}
+
+                ${project.video ?
+                    `<div class="card__image border-tlr-radius">
+                        <video src="${project.video}" controls muted preload="metadata" style="width: 100%; display: block;" class="border-tlr-radius"></video>
                     </div>`
                 : ''}
 
