@@ -579,3 +579,16 @@ a {
     bottom: 15px;
   }
 }
+
+.post-date {
+  font-size: 0.85em;
+  color: #888;
+}
+.post-body {
+  max-width: 720px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+.post-content img {
+  max-width: 100%;
+}

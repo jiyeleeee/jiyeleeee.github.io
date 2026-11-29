@@ -2,7 +2,19 @@
     <section class="section" id="blog-posts">
         <div class="full-width">
             <div class="section-heading" id="recent-posts-text">Blog</div>
-            <div class="blogs-wrapper" id="rss-feeds"></div>
+            <div class="blogs-wrapper">
+                {% for post in site.posts limit:6 %}
+                <div class="blog-post" onclick="window.location='{{ post.url | relative_url }}'">
+                    <div class="blog-link">
+                        <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+                        <span class="post-date">{{ post.date | date: "%d %b %Y" }}</span>
+                    </div>
+                    <div class="blog-goto-link">
+                        <img class="blog-arrow" src="{{ '/assets/images/right-open-mini.svg' | relative_url }}"/>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
         </div>
     </section>
 </div>

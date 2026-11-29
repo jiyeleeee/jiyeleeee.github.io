@@ -5,6 +5,9 @@ site_title: '@jiyelee - Jiyeon Lee '
 # Build settings
 markdown: kramdown
 exclude: [vendor/ruby]
+baseurl: /portfolio
+permalink: /blog/:year/:month/:title/
+
 
 # Personalization
 github_username: jiyeleeee
@@ -18,4 +21,5 @@ email: jiyeon1997lee@gmail.com
 profile_picture: assets/images/Jiyeon_Lee_Photo_1.jpg
 
 # Google Analytics ID
-google_analytics: 
+#google_analytics: 
+

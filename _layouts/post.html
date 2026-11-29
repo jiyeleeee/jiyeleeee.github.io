@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ page.title }} | {{ site.title }}</title>
+    <link rel="stylesheet" href="{{ '/vendor/css/normalize.css' | relative_url }}"/>
+    <link href="https://fonts.googleapis.com/css?family=PT+Sans" rel="stylesheet">
+    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}"/>
+    <link rel="shortcut icon" href="{{ '/assets/images/favicon.ico' | relative_url }}"/>
+</head>
+<body>
+    <div class="section-wrapper">
+        <section class="section post-page">
+            <div class="post-body">
+                <a href="{{ '/' | relative_url }}#blog-posts">&larr; Back</a>
+                <h1>{{ page.title }}</h1>
+                <p class="post-date">{{ page.date | date: "%d %b %Y" }}</p>
+                <div class="post-content">
+                    {{ content }}
+                </div>
+            </div>
+        </section>
+    </div>
+    {% include footer.html %}
+</body>
+</html>
