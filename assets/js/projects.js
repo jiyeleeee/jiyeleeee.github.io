@@ -15,7 +15,7 @@ let projects_obj = [
         demo: false,
         technologies: ['LangGraph', 'PostgreSQL', 'Docker', 'Azure'],
         description: "FinOps agent for cloud cost management, built as my own startup and selected for the EXIST-Women programme.",
-        categories: ['featured', 'ai', 'backend']
+        categories: ['featured', 'aillm', 'backend']
     },
     
     {
@@ -25,9 +25,18 @@ let projects_obj = [
         demo: false,
         technologies: ['Python', 'browser-use', 'LangChain',"GPT-4o", "asyncio"],
         description: "I built an agent that creates event registration and feedback forms in Google Forms from a plain-language request. On top of browser-use, I wrote custom Controller actions that open the target form and check that the agent actually has access to it, plus functions that add each question, switch it to the right type (short answer, date, dropdown and so on) and fill in the answer options. Over repeated test runs the agent often got the form right, but it also created empty or duplicated questions and sometimes stopped adding options halfway, which I documented in our evaluation. Team project for the LLM Agents course at Mannheim (2025).",
-        categories: ['featured', 'aillm']
+        categories: ['aillm']
     },
 
+    {
+        image: false,
+        link: 'https://github.com/jiyeleeee/master_thesis',
+        title: 'Master Thesis - Transferability of Reasoning Traces',
+        demo: false,
+        technologies: ['Python', 'vLLM', 'Qwen3', 'Hugging Face Transformers', 'Hugging Face Datasets', 'PyTorch', 'BLEURT', 'pandas', 'NumPy', 'uv', 'SLURM'],        description: "I built an agent that creates event registration and feedback forms in Google Forms from a plain-language request. On top of browser-use, I wrote custom Controller actions that open the target form and check that the agent actually has access to it, plus functions that add each question, switch it to the right type (short answer, date, dropdown and so on) and fill in the answer options. Over repeated test runs the agent often got the form right, but it also created empty or duplicated questions and sometimes stopped adding options halfway, which I documented in our evaluation. Team project for the LLM Agents course at Mannheim (2025).",
+        description: "My master's thesis tests whether reasoning traces from a large model can be reused by smaller models of the same family at inference time, with no extra training. Using Qwen3 from 0.6B to 32B, I generated traces with the large models and injected them into the small ones, evaluating on math (AMC23), commonsense (CommonsenseQA) and truthfulness (TruthfulQA). On logic and commonsense tasks the 0.6B and 1.7B models matched or even beat the 32B baseline, often with over 90% fewer thinking tokens and less evaluation time. Even with the final answers removed from the traces, the small models still reached the right conclusions on their own. Safety was the catch: on BeaverTails, the 8B model's attack success rate rose from 27.84% to 43.80% after injection, which suggests outside reasoning can work against a model's own safety alignment.",
+        categories: ['featured', 'aillm', 'research']
+    },
 
 
 
