@@ -38,7 +38,15 @@ let projects_obj = [
         categories: ['featured', 'aillm', 'research']
     },
 
-
+        {
+        image: false,
+        link: assets/images/Seminarpaper_JiyeonLee.pdf,
+        title: 'Seminar Paper - LLM Translation of Korean Poetry',
+        demo: false,
+        technologies: ['Python', 'Mistral-7B-Instruct', 'LM Studio', 'Prompt Engineering', 'MQM', 'Human Evaluation'],
+        description: "A seminar paper on whether an LLM can translate modern Korean poetry into English without losing its meaning and style. I ran Mistral-7B-Instruct locally through LM Studio with a Python script and translated 50 poems three ways: line by line (570 lines), stanza by stanza (118 stanzas) and as whole poems. Since automatic metrics like BLEU miss most of what matters in poetry, I annotated every output myself as a native Korean speaker using MQM error categories. Giving the model a whole stanza as context cut mistranslations from 943 to 625 and awkward phrasing from 113 to 43 compared to line-level translation, and it kept contrasting images and end rhymes that line-by-line translation lost. University of Mannheim, 2024.",
+        categories: ['aillm', 'research']
+    },
 
 ];
 
