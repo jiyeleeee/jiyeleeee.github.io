@@ -25,7 +25,7 @@ let projects_obj = [
         demo: false,
         technologies: ['Python', 'browser-use', 'LangChain',"GPT-4o", "asyncio"],
         description: "I built an agent that creates event registration and feedback forms in Google Forms from a plain-language request. On top of browser-use, I wrote custom Controller actions that open the target form and check that the agent actually has access to it, plus functions that add each question, switch it to the right type (short answer, date, dropdown and so on) and fill in the answer options. Over repeated test runs the agent often got the form right, but it also created empty or duplicated questions and sometimes stopped adding options halfway, which I documented in our evaluation. Team project for the LLM Agents course at Mannheim (2025).",
-        categories: ['featured', 'AI&LLM']
+        categories: ['featured', 'aillm']
     },
 
 
