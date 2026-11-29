@@ -40,7 +40,7 @@ let projects_obj = [
 
     {
         image: false,
-        link: assets/images/Seminarpaper_JiyeonLee.pdf,
+        link: '/assets/images/Seminarpaper_JiyeonLee.pdf',        
         title: 'Seminar Paper - LLM Translation of Korean Poetry',
         demo: false,
         technologies: ['Python', 'Mistral-7B-Instruct', 'LM Studio', 'Prompt Engineering', 'MQM', 'Human Evaluation'],
