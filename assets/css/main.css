@@ -601,3 +601,10 @@ a {
 .post-content img {
   max-width: 100%;
 }
+
+.section-hint {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #888;
+  margin: -10px 0 25px;
+}
