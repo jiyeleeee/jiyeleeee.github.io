@@ -24,7 +24,7 @@ let projects_obj = [
         title: 'AI Agent - Browser Interaction',
         demo: false,
         technologies: ['Python', 'browser-use', 'LangChain',"GPT-4o", "asyncio"],
-        description: "I built an agent that creates event registration and feedback forms in Google Forms from a plain-language request. On top of browser-use, I wrote custom Controller actions that open the target form and check that the agent actually has access to it, plus functions that add each question, switch it to the right type (short answer, date, dropdown and so on) and fill in the answer options. Over repeated test runs the agent often got the form right, but it also created empty or duplicated questions and sometimes stopped adding options halfway, which I documented in our evaluation. Team project for the LLM Agents course at Mannheim (2025).",
+        description: "I built an agent that creates event registration and feedback forms in Google Forms from a plain-language request. On top of browser-use, I wrote custom Controller actions that open the target form and check that the agent actually has access to it, plus functions that add each question, switch it to the right type (short answer, date, dropdown and so on) and fill in the answer options. Over repeated test runs the agent often got the form right, but it also created empty or duplicated questions and sometimes stopped adding options halfway, which I documented in our evaluation.",
         categories: ['aillm']
     },
 
@@ -33,7 +33,7 @@ let projects_obj = [
         link: 'https://github.com/jiyeleeee/master_thesis',
         title: 'Master Thesis - Transferability of Reasoning Traces',
         demo: false,
-        technologies: ['Python', 'vLLM', 'Qwen3', 'Hugging Face Transformers', 'Hugging Face Datasets', 'PyTorch', 'BLEURT', 'pandas', 'NumPy', 'uv', 'SLURM'],        description: "I built an agent that creates event registration and feedback forms in Google Forms from a plain-language request. On top of browser-use, I wrote custom Controller actions that open the target form and check that the agent actually has access to it, plus functions that add each question, switch it to the right type (short answer, date, dropdown and so on) and fill in the answer options. Over repeated test runs the agent often got the form right, but it also created empty or duplicated questions and sometimes stopped adding options halfway, which I documented in our evaluation. Team project for the LLM Agents course at Mannheim (2025).",
+        technologies: ['Python', 'vLLM', 'Qwen3', 'Hugging Face Transformers', 'Hugging Face Datasets', 'PyTorch', 'BLEURT', 'pandas', 'NumPy', 'uv', 'SLURM'],        description: "I built an agent that creates event registration and feedback forms in Google Forms from a plain-language request. On top of browser-use, I wrote custom Controller actions that open the target form and check that the agent actually has access to it, plus functions that add each question, switch it to the right type (short answer, date, dropdown and so on) and fill in the answer options. Over repeated test runs the agent often got the form right, but it also created empty or duplicated questions and sometimes stopped adding options halfway, which I documented in our evaluation. ",
         description: "My master's thesis tests whether reasoning traces from a large model can be reused by smaller models of the same family at inference time, with no extra training. Using Qwen3 from 0.6B to 32B, I generated traces with the large models and injected them into the small ones, evaluating on math (AMC23), commonsense (CommonsenseQA) and truthfulness (TruthfulQA). On logic and commonsense tasks the 0.6B and 1.7B models matched or even beat the 32B baseline, often with over 90% fewer thinking tokens and less evaluation time. Even with the final answers removed from the traces, the small models still reached the right conclusions on their own. Safety was the catch: on BeaverTails, the 8B model's attack success rate rose from 27.84% to 43.80% after injection, which suggests outside reasoning can work against a model's own safety alignment.",
         categories: ['featured', 'aillm', 'research']
     },
@@ -44,7 +44,7 @@ let projects_obj = [
         title: 'Seminar Paper - LLM Translation of Korean Poetry',
         demo: false,
         technologies: ['Python', 'Mistral-7B-Instruct', 'LM Studio', 'Prompt Engineering', 'MQM', 'Human Evaluation'],
-        description: "A seminar paper on whether an LLM can translate modern Korean poetry into English without losing its meaning and style. I ran Mistral-7B-Instruct locally through LM Studio with a Python script and translated 50 poems three ways: line by line (570 lines), stanza by stanza (118 stanzas) and as whole poems. Since automatic metrics like BLEU miss most of what matters in poetry, I annotated every output myself as a native Korean speaker using MQM error categories. Giving the model a whole stanza as context cut mistranslations from 943 to 625 and awkward phrasing from 113 to 43 compared to line-level translation, and it kept contrasting images and end rhymes that line-by-line translation lost. University of Mannheim, 2024.",
+        description: "A seminar paper on whether an LLM can translate modern Korean poetry into English without losing its meaning and style. I ran Mistral-7B-Instruct locally through LM Studio with a Python script and translated 50 poems three ways: line by line (570 lines), stanza by stanza (118 stanzas) and as whole poems. Since automatic metrics like BLEU miss most of what matters in poetry, I annotated every output myself as a native Korean speaker using MQM error categories. Giving the model a whole stanza as context cut mistranslations from 943 to 625 and awkward phrasing from 113 to 43 compared to line-level translation, and it kept contrasting images and end rhymes that line-by-line translation lost.",
         categories: ['aillm', 'research']
     },
 
@@ -56,6 +56,16 @@ let projects_obj = [
         technologies: ['Python', 'Neo4j', 'Cypher', 'Neo4j Python Driver', 'pandas', 'SciPy', 'Eurostat SDMX (XML)', 'Streamlit', 'streamlit-agraph', 'Plotly'],
         description: "A knowledge graph of tourism flows between European countries, built from Eurostat open data on data.europa.eu covering 12 years. I collected and cleaned the data, modelled it in Neo4j as countries linked to destinations by yearly flows with trip duration, and wrote the Cypher analyses: reciprocal tourism blocs, one-sided routes, post-COVID recovery from 2019 to 2022, short versus long stay destinations, hub centrality and how the network changed over time. A Streamlit app lets non-technical users run predefined or custom queries and see the results as charts.",
         categories: ['data']
+    },
+
+    {
+        image: '/assets/images/csm_mtp_AI_webcrawler_2_7c6f16fa50.jpg.webp',
+        link: '/assets/images/Teamproject_Project_Report.pdf',
+        title: 'Team Project - AI-powered Webcrawler for Business Information Extraction (in cooperation with Osapiens)',
+        demo: false,
+        technologies: ['Java', 'JavaScript', 'Python', 'JSOUP', 'Selenium', 'Web Crawling', 'Multithreading', 'NLP', 'Text Classification', 'Text Summarization', 'OpenAI API (GPT-3.5-Turbo)', 'Hugging Face'],        
+        description: "A team project with osapiens for Germany's Supply Chain Due Diligence Act: crawl a company's website and work out what it actually does as a NACE industry code. The crawler reached the homepage 94% of the time and picked the most relevant subpages by keyword, GPT-3.5 summarised products and services, and a Hugging Face model returned NACE predictions per sentence. I designed the selection algorithm on top of that, which scores candidates using the hierarchy of NACE codes (sector, niche, sub-niche) together with how often and how confidently each was predicted, and picks up to three codes per company. The pipeline went from a 37% hit rate in the first version to 75% accuracy in the final one.",
+        categories: ['featured', 'aillm', 'data']
     },
 
 ];
