@@ -8,15 +8,6 @@ $(document).ready(() => {
 // demo:  데모 링크 (없으면 false)
 // categories: 'featured'를 넣으면 첫 화면에 보임. 나머지는 버튼 id와 맞춰야 함 ('ai', 'backend', 'data')
 let projects_obj = [
-    {
-        image: false,
-        link: false,
-        title: 'Finoptix AI',
-        demo: false,
-        technologies: ['LangGraph', 'PostgreSQL', 'Docker', 'Azure'],
-        description: "FinOps agent for cloud cost management, built as my own startup and selected for the EXIST-Women programme.",
-        categories: ['featured', 'aillm', 'backend']
-    },
     
     {
         image: false,
@@ -68,6 +59,17 @@ let projects_obj = [
         categories: ['featured', 'aillm', 'data']
     },
 
+
+     {
+        image: false,
+        link: false,
+        title: 'Finoptix AI',
+        demo: false,
+        technologies: ['LangGraph', 'PostgreSQL', 'Docker', 'Azure'],
+        description: "FinOps agent for cloud cost management, built as my own startup and selected for the EXIST-Women programme.",
+        categories: ['featured', 'aillm', 'backend']
+    },
+    
 ];
 
 let render_projects = (slug) => {
