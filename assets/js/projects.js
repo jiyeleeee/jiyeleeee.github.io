@@ -70,6 +70,18 @@ let projects_obj = [
         categories: ['featured', 'aillm', 'backend']
     },
     
+
+    {
+        image: '/assets/images/Screenshot 2026-12-06 at 17.22.02.png',
+        link: 'https://github.com/jiyeleeee/email_ogr',
+        title: 'Applog',
+        demo: false,
+        technologies: ['Python', 'FastAPI', 'PostgreSQL', 'Gemini API', 'Gmail API', 'Next.js', 'TypeScript'],
+        description: "Job application tracker that reads my Gmail, sorts emails with rules and Gemini, and links them to each application on a Next.js dashboard. Checked against 287 hand-labelled emails.",
+        categories: ['featured', 'aillm', 'backend']
+    },
+
+
 ];
 
 let render_projects = (slug) => {
